@@ -1,0 +1,36 @@
+.quote-container {
+  text-align: center;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.quote {
+  font-size: 1.2rem;
+  margin: 20px auto;
+  max-width: 600px;
+  font-style: italic;
+}
+
+.count {
+  color: gray;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
